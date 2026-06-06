@@ -6,7 +6,7 @@ import { Home, TrendingUp, ArrowRight } from 'lucide-react';
 // clip-path diagonal divide la pantalla en dos zonas
 // Diagonal diferente a yolanda-morales: esta es /  (diagonal ascendente de izq a der)
 
-const ServiciosRangel = () => {
+const AgentServicios = () => {
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
   const [hovered, setHovered] = useState<'left' | 'right' | null>(null);
@@ -117,4 +117,4 @@ const ServiciosRangel = () => {
   );
 };
 
-export default ServiciosRangel;
+export default AgentServicios;

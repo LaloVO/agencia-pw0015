@@ -61,7 +61,7 @@ const MapPage = () => {
     <>
       <Helmet>
         <title>
-          Mapa de Propiedades | {user?.nombre_usuario ?? 'Héctor Rangel'}
+          Mapa de Propiedades | {user?.nombre_usuario ?? 'Asesor Demo'}
         </title>
         <meta
           name="description"

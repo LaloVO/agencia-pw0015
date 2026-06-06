@@ -65,7 +65,7 @@ const Navbar = () => {
             </div>
             <div className="text-left">
               <span className="font-serif font-bold text-sm text-white tracking-widest uppercase block leading-none">
-                Héctor Rangel
+                Asesor Demo
               </span>
               <span className="text-[10px] text-[#C9A84C] tracking-[0.15em] uppercase font-sans">
                 Asesor Inmobiliario

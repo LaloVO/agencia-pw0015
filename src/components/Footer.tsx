@@ -19,7 +19,7 @@ const Footer = () => {
               </div>
               <div>
                 <span className="font-serif font-bold text-sm text-white tracking-widest uppercase block leading-none">
-                  {user?.nombre_usuario ?? 'Héctor Rangel'}
+                  {user?.nombre_usuario ?? 'Asesor Demo'}
                 </span>
                 <span className="text-[10px] text-[#C9A84C] tracking-[0.15em] uppercase font-sans">
                   Asesor Inmobiliario
@@ -88,7 +88,7 @@ const Footer = () => {
 
         <div className="flex flex-col md:flex-row items-center justify-between gap-2">
           <p className="font-sans text-xs text-white/30">
-            © {new Date().getFullYear()} {user?.nombre_usuario ?? 'Héctor Rangel'} — Todos los derechos reservados
+            © {new Date().getFullYear()} {user?.nombre_usuario ?? 'Asesor Demo'} — Todos los derechos reservados
           </p>
           <p className="font-sans text-xs text-white/20">
             Saltillo, Coahuila, México

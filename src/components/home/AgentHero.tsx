@@ -8,7 +8,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 // Texto centrado anclado al tercio inferior
 // Buscador horizontal glassmorphic
 
-const HeroRangel = () => {
+const AgentHero = () => {
   const { user } = useSiteUser();
   const navigate = useNavigate();
   const [tipo, setTipo] = useState<'comprar' | 'rentar'>('comprar');
@@ -54,7 +54,7 @@ const HeroRangel = () => {
         <div className="max-w-4xl mx-auto">
           {/* Nombre del asesor (solo si disponible desde API) */}
           <p className="font-sans text-[#C9A84C] text-sm font-medium tracking-[0.25em] uppercase mb-3">
-            {user?.nombre_usuario ?? 'Héctor Rangel'} · Saltillo, Coahuila
+            {user?.nombre_usuario ?? 'Asesor Demo'} · Saltillo, Coahuila
           </p>
 
           {/* Headline — sin badge, sin pill */}
@@ -127,4 +127,4 @@ const HeroRangel = () => {
   );
 };
 
-export default HeroRangel;
+export default AgentHero;

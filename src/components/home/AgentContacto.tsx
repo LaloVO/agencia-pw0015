@@ -5,7 +5,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 // Sección de contacto con formulario liquid-glass
 // Fondo oscuro, inputs con focus animado terracota→dorado
 
-const ContactoRangel = () => {
+const AgentContacto = () => {
   const { user } = useSiteUser();
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
@@ -26,7 +26,7 @@ const ContactoRangel = () => {
   const handleWhatsApp = (e: React.FormEvent) => {
     e.preventDefault();
     const text = encodeURIComponent(
-      `Hola Héctor, soy ${form.nombre}.\nTel: ${form.telefono}\n${form.mensaje}`
+      `Hola Asesor Demo, soy ${form.nombre}.\nTel: ${form.telefono}\n${form.mensaje}`
     );
     window.open(`https://wa.me/${telClean}?text=${text}`, '_blank');
     setSent(true);
@@ -55,7 +55,7 @@ const ContactoRangel = () => {
             </p>
 
             <a
-              href={`https://wa.me/${telClean}?text=${encodeURIComponent('Hola Héctor, me gustaría información sobre propiedades.')}`}
+              href={`https://wa.me/${telClean}?text=${encodeURIComponent('Hola Asesor Demo, me gustaría información sobre propiedades.')}`}
               target="_blank"
               rel="noopener noreferrer"
               id="contacto-whatsapp-directo"
@@ -146,4 +146,4 @@ const ContactoRangel = () => {
   );
 };
 
-export default ContactoRangel;
+export default AgentContacto;

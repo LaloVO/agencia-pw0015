@@ -10,7 +10,7 @@ const STATS = [
   { value: '100%', label: 'Acompañamiento en el proceso' },
 ];
 
-const StatsRangel = () => {
+const AgentStats = () => {
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
 
@@ -51,4 +51,4 @@ const StatsRangel = () => {
   );
 };
 
-export default StatsRangel;
+export default AgentStats;

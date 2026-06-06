@@ -57,7 +57,7 @@ export default {
           border: "hsl(var(--sidebar-border))",
           ring: "hsl(var(--sidebar-ring))",
         },
-        // Héctor Rangel — Paleta extraída de materiales
+        // Asesor Demo — Paleta extraída de materiales
         // 70% Fondo: azul noche profundo
         // 20% Autoridad: blanco frío / slate claro
         // 10% Acento: dorado champagne
@@ -70,7 +70,7 @@ export default {
         },
       },
       fontFamily: {
-        // Héctor usa Montserrat bold condensado en todos sus materiales
+        // Asesor Demo usa Montserrat bold condensado en todos sus materiales
         serif: ['"Montserrat"', 'sans-serif'],
         sans:  ['"Inter"', 'system-ui', 'sans-serif'],
       },

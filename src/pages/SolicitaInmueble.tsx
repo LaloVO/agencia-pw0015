@@ -16,10 +16,10 @@ export default function SolicitaInmueble() {
   return (
     <>
       <Helmet>
-        <title>Búsqueda Inteligente Inmobiliaria | {user?.nombre_usuario ?? "Héctor Rangel"}</title>
+        <title>Búsqueda Inteligente Inmobiliaria | {user?.nombre_usuario ?? "Asesor Demo"}</title>
         <meta
           name="description"
-          content="Define tu perfil de búsqueda inmobiliaria en Saltillo. Héctor Rangel, asesor de confianza, encuentra propiedades exclusivas que se ajustan a tu presupuesto y estilo de vida."
+          content="Define tu perfil de búsqueda inmobiliaria en Saltillo. Asesor Demo, asesor de confianza, encuentra propiedades exclusivas que se ajustan a tu presupuesto y estilo de vida."
         />
       </Helmet>
 

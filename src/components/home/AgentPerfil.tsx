@@ -6,7 +6,7 @@ import { useSiteUser } from '@/hooks/useSiteUser';
 // Foto del asesor como fondo completo de la sección
 // Gradient oscuro, texto y CTAs centrados encima
 
-const PerfilRangel = () => {
+const AgentPerfil = () => {
   const { user } = useSiteUser();
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
@@ -21,7 +21,7 @@ const PerfilRangel = () => {
   }, []);
 
   const telClean = (user?.telefono_usuario ?? '528441336222').replace(/\D/g, '');
-  const whatsappUrl = `https://wa.me/${telClean}?text=${encodeURIComponent('Hola Héctor, me gustaría saber más sobre tus propiedades.')}`;
+  const whatsappUrl = `https://wa.me/${telClean}?text=${encodeURIComponent('Hola Asesor Demo, me gustaría saber más sobre tus propiedades.')}`;
 
   // Foto real del asesor — si API devuelve imagen, se usa; si no, la foto profesional de los materiales
   const profileImage = user?.imagen_perfil_usuario
@@ -36,7 +36,7 @@ const PerfilRangel = () => {
       {/* Foto del asesor como background */}
       <img
         src={profileImage}
-        alt={user?.nombre_usuario ?? 'Héctor Rangel'}
+        alt={user?.nombre_usuario ?? 'Asesor Demo'}
         className="absolute inset-0 w-full h-full object-cover object-top"
       />
 
@@ -54,7 +54,7 @@ const PerfilRangel = () => {
         <div className="w-12 h-px bg-[#C9A84C] mb-5" />
 
         <h2 className="font-serif font-black text-white text-3xl md:text-5xl mb-2">
-          {user?.nombre_usuario ?? 'Héctor Rangel'}
+          {user?.nombre_usuario ?? 'Asesor Demo'}
         </h2>
         <p className="font-sans text-[#C9A84C] text-sm font-medium tracking-[0.2em] uppercase mb-4">
           Asesor Inmobiliario · Saltillo, Coahuila
@@ -88,4 +88,4 @@ const PerfilRangel = () => {
   );
 };
 
-export default PerfilRangel;
+export default AgentPerfil;

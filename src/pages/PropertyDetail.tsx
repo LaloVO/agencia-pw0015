@@ -19,7 +19,7 @@ const PropertyDetail = () => {
 
   const whatsappNumber = user?.telefono_usuario?.replace(/\D/g, '') ?? '528441336222';
   const whatsappMsg = property
-    ? encodeURIComponent(`Hola Héctor, me interesa la propiedad: ${property.nombre}`)
+    ? encodeURIComponent(`Hola Asesor Demo, me interesa la propiedad: ${property.nombre}`)
     : '';
   const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${whatsappMsg}`;
 
@@ -64,7 +64,7 @@ const PropertyDetail = () => {
   return (
     <>
       <Helmet>
-        <title>{property.nombre} | {user?.nombre_usuario ?? 'Héctor Rangel'}</title>
+        <title>{property.nombre} | {user?.nombre_usuario ?? 'Asesor Demo'}</title>
         <meta name="description" content={property.descripcion ?? property.nombre} />
       </Helmet>
 

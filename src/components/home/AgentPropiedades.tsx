@@ -7,7 +7,7 @@ import PropertyCard from '@/components/PropertyCard';
 // P4 — Bento Grid de Propiedades
 // 1 grande (col-span-2 row-span-2) + tarjetas normales al costado
 
-const PropiedadesRangel = () => {
+const AgentPropiedades = () => {
   const { properties, isLoading } = useProperties({ limit: 5 });
   const ref = useRef<HTMLElement>(null);
   const [visible, setVisible] = useState(false);
@@ -93,4 +93,4 @@ const PropiedadesRangel = () => {
   );
 };
 
-export default PropiedadesRangel;
+export default AgentPropiedades;
